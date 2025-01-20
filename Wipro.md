@@ -41,3 +41,14 @@
 41. What are s3 policies and ACL difference.
 42. How to find a file location.
 43. Difference between ALB, NLB .
+
+
+1.differnce between disk & file system.
+2. Linux commands
+3. What is virtual memory, heap memory 
+4. K8s architecture 
+5. Scenario based questions on k8s, ingress controllers 
+6. Any Sample docker image & layers  of containers 
+7. Difference between Vm & containers
+8. Pod vs statefulset vs deployment 
+9. Deployment strategies 10.  SLA & SLO 
