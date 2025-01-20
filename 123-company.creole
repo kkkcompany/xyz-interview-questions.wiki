@@ -1,0 +1,22 @@
+what is docker trusted registry?
+Can You write Docker file order to run a Java Application?
+what is command that you will running to docker image?
+What is docker version using in your Company?
+what is difference between run Command and CMD?
+when run command excuted and when CMD command excuted?
+what is difference between ADD and COPY?
+when do we use ADD command and COPY command?
+What is docker CP command?
+when ever you going to run your container out of  an image  so that specfic memory for the container?
+how do we view the logs of the container what command we use?
+can you tell me kubernetes architecture?
+what are the components master node and Control plane?
+what is the difference between the replication set and replication controller?
+what are the kuberenetes resources?
+what are the  resources you worked on?
+you have a EKS cluster two projects Project-A, Project-B you wanted to run all kubernetes resources Deployment of project-A group project-B separately how do you achieve islotion?
+what are the namespaces?
+how do i list of pods what is kubectl command?
+system architecture your application architecture how you what way you deploy on kuberenetes?* * * 1. > 
+***
+* 
