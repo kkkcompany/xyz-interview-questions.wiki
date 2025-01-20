@@ -17,6 +17,8 @@ what are the  resources you worked on?
 you have a EKS cluster two projects Project-A, Project-B you wanted to run all kubernetes resources Deployment of project-A group project-B separately how do you achieve islotion?
 what are the namespaces?
 how do i list of pods what is kubectl command?
-system architecture your application architecture how you what way you deploy on kuberenetes?* * * 1. > 
+system architecture your application architecture how you what way you deploy on kuberenetes?
+What is the difference between bind mounts and docker volume?And when to use what?
+* * * 1. > 
 ***
 * 
